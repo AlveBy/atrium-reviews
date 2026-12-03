@@ -44,6 +44,7 @@
             "resources": [
                 "Atrium\\Reviews\\Models\\Review"
             ],
+            "menu": {"icon": "star"},
             "migrations": "database/migrations"
         },
         "laravel": {
